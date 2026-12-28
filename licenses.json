@@ -1,0 +1,15 @@
+{
+  "program": "lijan",
+  "updatedAt": "2026-12-28T07:37:43.186Z",
+  "activated": [
+    "SCH-D9DT-19FA"
+  ],
+  "devices": {
+    "SCH-D9DT-19FA": {
+      "status": "active",
+      "note": "ابتدائية 25 الخرج",
+      "activatedAt": "2026-12-28T07:37:43.186Z",
+      "updatedAt": "2026-12-28T07:37:43.186Z"
+    }
+  }
+}
