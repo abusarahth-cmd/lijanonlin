@@ -1,8 +1,9 @@
 {
   "program": "lijan",
-  "updatedAt": "2026-12-28T07:37:43.186Z",
+  "updatedAt": "2026-12-28T08:39:11.934Z",
   "activated": [
-    "SCH-D9DT-19FA"
+    "SCH-D9DT-19FA",
+    "SCH-D9DC-19FA"
   ],
   "devices": {
     "SCH-D9DT-19FA": {
@@ -10,6 +11,12 @@
       "note": "ابتدائية 25 الخرج",
       "activatedAt": "2026-12-28T07:37:43.186Z",
       "updatedAt": "2026-12-28T07:37:43.186Z"
+    },
+    "SCH-D9DC-19FA": {
+      "status": "active",
+      "note": "عميل لجان الاختبارات",
+      "activatedAt": "2026-12-28T08:39:11.934Z",
+      "updatedAt": "2026-12-28T08:39:11.934Z"
     }
   }
 }
