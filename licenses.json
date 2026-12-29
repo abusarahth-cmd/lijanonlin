@@ -1,9 +1,10 @@
 {
   "program": "lijan",
-  "updatedAt": "2026-12-29T06:31:37.596Z",
+  "updatedAt": "2026-12-29T09:52:09.069Z",
   "activated": [
     "SCH-D9DC-19FA",
-    "SCH-15E4-6738"
+    "SCH-15E4-6738",
+    "SCH-8112-BB63"
   ],
   "devices": {
     "SCH-D9DC-19FA": {
@@ -19,6 +20,13 @@
       "phone": "0554483945",
       "activatedAt": "2026-12-29T06:31:03.316Z",
       "updatedAt": "2026-12-29T06:31:37.596Z"
+    },
+    "SCH-8112-BB63": {
+      "status": "active",
+      "note": "السحيباني",
+      "phone": "0554448124",
+      "activatedAt": "2026-12-29T09:52:09.069Z",
+      "updatedAt": "2026-12-29T09:52:09.069Z"
     }
   }
 }
