@@ -1,6 +1,6 @@
 {
   "program": "lijan",
-  "updatedAt": "2026-12-29T09:52:09.069Z",
+  "updatedAt": "2026-12-31T12:13:46.174Z",
   "activated": [
     "SCH-D9DC-19FA",
     "SCH-15E4-6738",
@@ -16,10 +16,10 @@
     },
     "SCH-15E4-6738": {
       "status": "active",
-      "note": "ابتتدائية امنه بالخرج",
+      "note": "ابتدائية امنه بالخرج",
       "phone": "0554483945",
       "activatedAt": "2026-12-29T06:31:03.316Z",
-      "updatedAt": "2026-12-29T06:31:37.596Z"
+      "updatedAt": "2026-12-31T12:13:46.174Z"
     },
     "SCH-8112-BB63": {
       "status": "active",
